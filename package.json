@@ -1,0 +1,41 @@
+{
+  "name": "session-compress",
+  "version": "1.0.0",
+  "description": "自动压缩 CoPaw session 文件，防止 token 超限错误",
+  "author": "杰仔",
+  "license": "MIT",
+  "keywords": [
+    "copaw",
+    "skill",
+    "session",
+    "compress",
+    "token",
+    "cleanup"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zhaolongjie/session-compress-skill"
+  },
+  "scripts": {
+    "install": "install.bat",
+    "uninstall": "uninstall.bat",
+    "test": "python tests/test_compress.py"
+  },
+  "files": [
+    "compress_session.py",
+    "SKILL.md",
+    "README.md",
+    "examples/",
+    "tests/"
+  ],
+  "engines": {
+    "python": ">=3.8",
+    "copaw": ">=1.0.0"
+  },
+  "config": {
+    "KEEP_LAST": 20,
+    "TOKEN_THRESHOLD": 100000,
+    "BACKUP_ENABLED": true,
+    "BACKUP_MAX_COUNT": 10
+  }
+}
